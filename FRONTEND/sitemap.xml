@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+        http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- SITEMAP - BerilsOn Loneke                               -->
+    <!-- Atualização: Manual (atualizar sempre que adicionar páginas) -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+
+    <!-- Página Principal -->
+    <url>
+        <loc>https://berilsonloneke.com/</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>1.0</priority>
+    </url>
+
+    <!-- Páginas Principais -->
+    <url>
+        <loc>https://berilsonloneke.com/sobre</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/formacoes</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/blog</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>daily</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/dicas</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/mentoria</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/contato</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+
+    <!-- Páginas de Autenticação -->
+    <url>
+        <loc>https://berilsonloneke.com/login</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/registro</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+    </url>
+
+    <!-- Páginas Legais -->
+    <url>
+        <loc>https://berilsonloneke.com/politica-privacidade</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/termos-uso</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>yearly</changefreq>
+        <priority>0.4</priority>
+    </url>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- POSTS DO BLOG (Exemplo - Adicionar conforme criar)     -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+
+    <url>
+        <loc>https://berilsonloneke.com/blog/monetizar-site-google-adsense-2026</loc>
+        <lastmod>2026-01-15</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/blog/python-iniciantes-guia-completo-2026</loc>
+        <lastmod>2026-01-12</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/blog/seo-2026-tecnicas-funcionam</loc>
+        <lastmod>2026-01-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+
+    <!-- ═══════════════════════════════════════════════════════ -->
+    <!-- FORMAÇÕES/CURSOS (Exemplo - Adicionar conforme criar)  -->
+    <!-- ═══════════════════════════════════════════════════════ -->
+
+    <url>
+        <loc>https://berilsonloneke.com/formacoes/fundamentos-web</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/formacoes/monetizacao-adsense</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+    <url>
+        <loc>https://berilsonloneke.com/formacoes/full-stack-developer</loc>
+        <lastmod>2026-01-27</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+
+</urlset>
+
+<!-- 
+═══════════════════════════════════════════════════════
+INSTRUÇÕES DE USO:
+
+1. Substitua "berilsonloneke.com" pelo seu domínio real
+
+2. Atualize <lastmod> sempre que modificar uma página
+   Formato: YYYY-MM-DD
+
+3. Defina <changefreq> baseado na frequência de atualização:
+   - always: Sempre que acessada
+   - hourly: A cada hora
+   - daily: Diariamente
+   - weekly: Semanalmente
+   - monthly: Mensalmente
+   - yearly: Anualmente
+   - never: Nunca muda (arquivado)
+
+4. Prioridade (<priority>):
+   - 1.0: Página mais importante (geralmente homepage)
+   - 0.8-0.9: Páginas muito importantes
+   - 0.6-0.7: Páginas importantes
+   - 0.4-0.5: Páginas secundárias
+   - 0.0-0.3: Páginas de baixa prioridade
+
+5. Adicione este sitemap ao Google Search Console
+
+6. Referencie este sitemap no robots.txt
+
+7. Para sites grandes, considere criar sitemaps separados:
+   - sitemap-blog.xml
+   - sitemap-cursos.xml
+   - sitemap-pages.xml
+   E usar um sitemap index
+
+═══════════════════════════════════════════════════════
+-->

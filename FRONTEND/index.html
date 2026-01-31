@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BerilsOn Loneke - Mentor e Formador Digital especializado em Tecnologia, Programação, SEO e Monetização Digital. Transforme conhecimento em renda.">
+    <meta name="keywords" content="mentor digital, formação tecnologia, programação, SEO, monetização, AdSense, desenvolvimento web">
+    <meta name="author" content="BerilsOn Loneke">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="BerilsOn Loneke | Mentor & Formador Digital">
+    <meta property="og:description" content="Aprenda Tecnologia com Estratégia. Transforme Conhecimento em Renda.">
+    <meta property="og:type" content="website">
+    
+    <title>BerilsOn Loneke | Mentor & Formador Digital</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <span class="code-bracket">&lt;</span>
+                <span class="loading-text">BerilsOn</span>
+                <span class="code-bracket">/&gt;</span>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="/" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                BerilsOn
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Início</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#formacoes" class="nav-link">Formações</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#dicas" class="nav-link">Dicas</a>
+                <a href="#mentoria" class="nav-link">Mentoria</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </div>
+
+            <div class="nav-actions">
+                <a href="#login" class="btn-secondary">Entrar</a>
+                <a href="#registro" class="btn-primary">Criar Conta</a>
+                <button class="mobile-toggle" id="mobileToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slides -->
+    <section class="hero" id="home">
+        <div class="hero-slides">
+            <div class="hero-slide active" style="background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(0, 50, 0, 0.75)), url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1920');">
+                <div class="hero-content">
+                    <div class="hero-badge" data-aos="fade-down">
+                        <i class="fas fa-code"></i>
+                        <span>Mentor & Formador Digital</span>
+                    </div>
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                        Aprenda Tecnologia<br>
+                        <span class="gradient-text">com Estratégia</span>
+                    </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        Domine programação, SEO e monetização digital com métodos comprovados
+                    </p>
+                    <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+                        <a href="#registro" class="btn-hero-primary">
+                            <span>Criar Conta Gratuitamente</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#formacoes" class="btn-hero-secondary">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Explorar Conteúdos</span>
+                        </a>
+                    </div>
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                        <div class="stat-item">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Alunos Ativos</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Aulas Práticas</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">95%</div>
+                            <div class="stat-label">Satisfação</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(0, 80, 0, 0.75)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1920');">
+                <div class="hero-content">
+                    <div class="hero-badge" data-aos="fade-down">
+                        <i class="fas fa-rocket"></i>
+                        <span>Crescimento Digital</span>
+                    </div>
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                        Transforme Conhecimento<br>
+                        <span class="gradient-text">em Renda</span>
+                    </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        Estratégias práticas de monetização com AdSense, afiliados e produtos digitais
+                    </p>
+                    <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+                        <a href="#mentoria" class="btn-hero-primary">
+                            <span>Solicitar Mentoria</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#blog" class="btn-hero-secondary">
+                            <i class="fas fa-book-open"></i>
+                            <span>Ler Artigos</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-slide" style="background-image: linear-gradient(135deg, rgba(0, 0, 0, 0.85), rgba(20, 80, 20, 0.75)), url('https://images.unsplash.com/photo-1531297484001-80022131f5a1?w=1920');">
+                <div class="hero-content">
+                    <div class="hero-badge" data-aos="fade-down">
+                        <i class="fas fa-users"></i>
+                        <span>Comunidade Ativa</span>
+                    </div>
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                        Mentoria, Formação e<br>
+                        <span class="gradient-text">Monetização Digital</span>
+                    </h1>
+                    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="200">
+                        Junte-se a centenas de criadores que estão construindo suas carreiras digitais
+                    </p>
+                    <div class="hero-cta" data-aos="fade-up" data-aos-delay="300">
+                        <a href="#registro" class="btn-hero-primary">
+                            <span>Entrar na Comunidade</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#dicas" class="btn-hero-secondary">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Ver Dicas Rápidas</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-navigation">
+            <button class="hero-nav-btn prev" id="heroPrev">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="hero-dots" id="heroDots"></div>
+            <button class="hero-nav-btn next" id="heroNext">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll para explorar</span>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section class="section-sobre" id="sobre">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Autoridade Digital</span>
+                <h2 class="section-title">Sobre <span class="gradient-text">BerilsOn Loneke</span></h2>
+                <p class="section-subtitle">Mentor, formador e criador de conteúdo especializado em tecnologia e monetização digital</p>
+            </div>
+
+            <div class="sobre-content">
+                <div class="sobre-image" data-aos="fade-right">
+                    <div class="image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600" alt="BerilsOn Loneke">
+                        <div class="image-overlay">
+                            <div class="overlay-stats">
+                                <div class="overlay-stat">
+                                    <i class="fas fa-award"></i>
+                                    <span>5+ Anos de Experiência</span>
+                                </div>
+                                <div class="overlay-stat">
+                                    <i class="fas fa-code"></i>
+                                    <span>Desenvolvedor Full Stack</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sobre-text" data-aos="fade-left">
+                    <h3>Transformando Vidas Através da Tecnologia</h3>
+                    <p>Sou BerilsOn Loneke, mentor e formador digital com uma missão clara: capacitar pessoas a dominarem a tecnologia e transformarem conhecimento em renda sustentável.</p>
+                    
+                    <p>Com anos de experiência em desenvolvimento web, SEO e monetização digital, criei um método prático e estratégico que já ajudou centenas de alunos a iniciarem suas carreiras digitais.</p>
+
+                    <div class="expertise-grid">
+                        <div class="expertise-item">
+                            <i class="fas fa-laptop-code"></i>
+                            <div>
+                                <h4>Desenvolvimento Web</h4>
+                                <p>HTML, CSS, JavaScript, React e mais</p>
+                            </div>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-search-dollar"></i>
+                            <div>
+                                <h4>SEO & Monetização</h4>
+                                <p>AdSense, afiliados e produtos digitais</p>
+                            </div>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-chart-line"></i>
+                            <div>
+                                <h4>Crescimento Digital</h4>
+                                <p>Estratégias de tráfego e conversão</p>
+                            </div>
+                        </div>
+                        <div class="expertise-item">
+                            <i class="fas fa-graduation-cap"></i>
+                            <div>
+                                <h4>Formação Completa</h4>
+                                <p>Do zero ao profissional</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#mentoria" class="btn-primary">
+                        <span>Solicitar Mentoria Individual</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formações Section -->
+    <section class="section-formacoes" id="formacoes">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Conteúdos Premium</span>
+                <h2 class="section-title">Formações e <span class="gradient-text">Cursos</span></h2>
+                <p class="section-subtitle">Aprenda com aulas práticas, projetos reais e suporte personalizado</p>
+            </div>
+
+            <div class="formacoes-grid">
+                <div class="formacao-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="formacao-badge">Iniciante</div>
+                    <div class="formacao-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Fundamentos da Web</h3>
+                    <p>Aprenda HTML, CSS e JavaScript do zero. Crie seus primeiros sites responsivos e interativos.</p>
+                    <ul class="formacao-features">
+                        <li><i class="fas fa-check"></i> 30 aulas práticas</li>
+                        <li><i class="fas fa-check"></i> Projetos reais</li>
+                        <li><i class="fas fa-check"></i> Certificado</li>
+                    </ul>
+                    <div class="formacao-footer">
+                        <div class="formacao-price">
+                            <span class="price-label">Grátis</span>
+                        </div>
+                        <a href="#registro" class="btn-formacao">Começar Agora</a>
+                    </div>
+                </div>
+
+                <div class="formacao-card featured" data-aos="fade-up" data-aos-delay="200">
+                    <div class="featured-tag">Mais Popular</div>
+                    <div class="formacao-badge">Intermediário</div>
+                    <div class="formacao-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Monetização com AdSense</h3>
+                    <p>Estratégias avançadas para maximizar receita com Google AdSense. SEO, tráfego e otimização.</p>
+                    <ul class="formacao-features">
+                        <li><i class="fas fa-check"></i> 45 aulas detalhadas</li>
+                        <li><i class="fas fa-check"></i> Cases reais de sucesso</li>
+                        <li><i class="fas fa-check"></i> Suporte direto</li>
+                        <li><i class="fas fa-check"></i> Acesso vitalício</li>
+                    </ul>
+                    <div class="formacao-footer">
+                        <div class="formacao-price">
+                            <span class="price-old">45.000 Kz</span>
+                            <span class="price-current">45.000 Kz</span>
+                        </div>
+                        <a href="#registro" class="btn-formacao">Garantir Vaga</a>
+                    </div>
+                </div>
+
+                <div class="formacao-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="formacao-badge">Avançado</div>
+                    <div class="formacao-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Full Stack Developer</h3>
+                    <p>Torne-se desenvolvedor completo. React, Node.js, bancos de dados e deploy profissional.</p>
+                    <ul class="formacao-features">
+                        <li><i class="fas fa-check"></i> 80+ horas de conteúdo</li>
+                        <li><i class="fas fa-check"></i> Projetos portfólio</li>
+                        <li><i class="fas fa-check"></i> Mentoria em grupo</li>
+                    </ul>
+                    <div class="formacao-footer">
+                        <div class="formacao-price">
+                            <span class="price-label">Em breve</span>
+                        </div>
+                        <a href="#registro" class="btn-formacao disabled">Lista de Espera</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section-blog" id="blog">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Conteúdo de Valor</span>
+                <h2 class="section-title">Artigos do <span class="gradient-text">Blog</span></h2>
+                <p class="section-subtitle">Aprenda com tutoriais, dicas e estratégias atualizadas semanalmente</p>
+            </div>
+
+            <!-- AdSense Placeholder -->
+            <div class="adsense-placeholder" data-aos="fade-up">
+                <div class="adsense-label">Publicidade</div>
+                <div class="adsense-content">
+                    <!-- Google AdSense Code Here -->
+                    <p>Google AdSense - Banner Superior</p>
+                </div>
+            </div>
+
+            <div class="blog-grid">
+                <article class="blog-card featured-post" data-aos="fade-up" data-aos-delay="100">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800" alt="Como Monetizar com AdSense">
+                        <div class="blog-category">SEO & Monetização</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 15 Jan 2026</span>
+                            <span><i class="fas fa-clock"></i> 8 min</span>
+                        </div>
+                        <h3>Como Monetizar seu Site com Google AdSense em 2026</h3>
+                        <p>Descubra as estratégias comprovadas para aprovar sua conta AdSense e maximizar sua receita com tráfego orgânico...</p>
+                        <a href="#" class="blog-link">
+                            Ler artigo completo
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1593720213428-28a5b9e94613?w=600" alt="Python para Iniciantes">
+                        <div class="blog-category">Programação</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 12 Jan 2026</span>
+                            <span><i class="fas fa-clock"></i> 6 min</span>
+                        </div>
+                        <h3>Python para Iniciantes: Guia Completo 2026</h3>
+                        <p>Aprenda Python do zero com exemplos práticos e projetos reais. O guia definitivo para começar...</p>
+                        <a href="#" class="blog-link">
+                            Ler artigo completo
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="blog-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600" alt="SEO 2026">
+                        <div class="blog-category">SEO</div>
+                    </div>
+                    <div class="blog-content">
+                        <div class="blog-meta">
+                            <span><i class="fas fa-calendar"></i> 10 Jan 2026</span>
+                            <span><i class="fas fa-clock"></i> 10 min</span>
+                        </div>
+                        <h3>SEO em 2026: As Técnicas que Realmente Funcionam</h3>
+                        <p>Atualize suas estratégias de SEO com as melhores práticas para ranquear no Google...</p>
+                        <a href="#" class="blog-link">
+                            Ler artigo completo
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="blog-cta" data-aos="fade-up">
+                <a href="#" class="btn-secondary">
+                    Ver Todos os Artigos
+                    <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+
+            <!-- AdSense Sidebar Placeholder -->
+            <div class="adsense-sidebar">
+                <div class="adsense-label">Publicidade</div>
+                <div class="adsense-content">
+                    <!-- Google AdSense Code Here -->
+                    <p>AdSense Sidebar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dicas Section -->
+    <section class="section-dicas" id="dicas">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag">Aprenda Rápido</span>
+                <h2 class="section-title">Dicas <span class="gradient-text">Práticas</span></h2>
+                <p class="section-subtitle">Conteúdos rápidos e diretos para aplicar hoje mesmo</p>
+            </div>
+
+            <div class="dicas-grid">
+                <div class="dica-card" data-aos="flip-up" data-aos-delay="100">
+                    <div class="dica-number">01</div>
+                    <div class="dica-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Otimize Velocidade</h3>
+                    <p>Core Web Vitals são cruciais para SEO. Comprima imagens, minifique código e use CDN.</p>
+                </div>
+
+                <div class="dica-card" data-aos="flip-up" data-aos-delay="200">
+                    <div class="dica-number">02</div>
+                    <div class="dica-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Palavras-Chave Long Tail</h3>
+                    <p>Foque em termos específicos com menor concorrência para rankear mais rápido.</p>
+                </div>
+
+                <div class="dica-card" data-aos="flip-up" data-aos-delay="300">
+                    <div class="dica-number">03</div>
+                    <div class="dica-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Mobile First</h3>
+                    <p>80% dos usuários acessam pelo celular. Design responsivo não é opcional.</p>
+                </div>
+
+                <div class="dica-card" data-aos="flip-up" data-aos-delay="400">
+                    <div class="dica-number">04</div>
+                    <div class="dica-icon">
+                        <i class="fas fa-link"></i>
+                    </div>
+                    <h3>Link Building Interno</h3>
+                    <p>Conecte seus conteúdos estrategicamente para melhorar navegação e SEO.</p>
+                </div>
+
+                <div class="dica-card" data-aos="flip-up" data-aos-delay="500">
+                    <div class="dica-number">05</div>
+                    <div class="dica-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Analytics Essencial</h3>
+                    <p>Google Analytics e Search Console são fundamentais para crescimento.</p>
+                </div>
+
+                <div class="dica-card" data-aos="flip-up" data-aos-delay="600">
+                    <div class="dica-number">06</div>
+                    <div class="dica-icon">
+                        <i class="fas fa-pen-fancy"></i>
+                    </div>
+                    <h3>Conteúdo de Valor</h3>
+                    <p>Qualidade supera quantidade. Um artigo completo vale mais que dez rasos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section-cta">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Pronto para Transformar sua Carreira Digital?</h2>
+                <p>Junte-se a centenas de alunos que já estão construindo renda online com conhecimento estratégico</p>
+                <div class="cta-buttons">
+                    <a href="#registro" class="btn-cta-primary">
+                        Criar Conta Gratuitamente
+                        <i class="fas fa-rocket"></i>
+                    </a>
+                    <a href="#mentoria" class="btn-cta-secondary">
+                        Agendar Mentoria
+                        <i class="fas fa-calendar-alt"></i>
+                    </a>
+                </div>
+                <div class="cta-trust">
+                    <div class="trust-item">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>100% Seguro</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-infinity"></i>
+                        <span>Acesso Vitalício</span>
+                    </div>
+                    <div class="trust-item">
+                        <i class="fas fa-headset"></i>
+                        <span>Suporte Dedicado</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>
+                        BerilsOn
+                        <span class="logo-bracket">/&gt;</span>
+                    </div>
+                    <p class="footer-description">
+                        Mentor e formador digital especializado em tecnologia, programação, SEO e monetização digital.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Navegação</h4>
+                    <ul class="footer-links">
+                        <li><a href="#sobre">Sobre</a></li>
+                        <li><a href="#formacoes">Formações</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#dicas">Dicas</a></li>
+                        <li><a href="#mentoria">Mentoria</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Recursos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#login">Área do Aluno</a></li>
+                        <li><a href="#registro">Criar Conta</a></li>
+                        <li><a href="#contato">Contato</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Suporte</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Uso</a></li>
+                        <li><a href="#">Cookies</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Newsletter</h4>
+                    <p>Receba dicas e conteúdos exclusivos</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Seu melhor email" required>
+                        <button type="submit">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 BerilsOn Loneke. Todos os direitos reservados.</p>
+                <p>Desenvolvido com <i class="fas fa-heart"></i> e muito <i class="fas fa-code"></i></p>
+            </div>
+        </div>
+
+        <!-- AdSense Footer Placeholder -->
+        <div class="adsense-footer">
+            <div class="adsense-label">Publicidade</div>
+            <div class="adsense-content">
+                <!-- Google AdSense Code Here -->
+                <p>Google AdSense - Footer</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

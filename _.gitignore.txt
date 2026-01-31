@@ -1,0 +1,231 @@
+# ═══════════════════════════════════════════════════════
+# .gitignore - BerilsOn Loneke Site
+# ═══════════════════════════════════════════════════════
+
+# ===================================
+# ARQUIVOS DO SISTEMA OPERACIONAL
+# ===================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ===================================
+# IDEs E EDITORES
+# ===================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# JetBrains (WebStorm, PhpStorm, etc)
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ===================================
+# NODE.JS / NPM
+# ===================================
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+.cache/
+
+# ===================================
+# BACKEND
+# ===================================
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Database
+*.sqlite
+*.db
+
+# Uploads (exceto exemplos)
+uploads/*
+!uploads/.gitkeep
+
+# ===================================
+# FRONTEND
+# ===================================
+
+# CSS preprocessor outputs
+*.css.map
+*.sass.map
+*.scss.map
+
+# Minified files (se gerados automaticamente)
+*.min.js
+*.min.css
+
+# ===================================
+# ASSETS TEMPORÁRIOS
+# ===================================
+
+# Imagens originais não otimizadas
+assets/images/originals/
+assets/images/raw/
+
+# Cache de imagens
+assets/images/.cache/
+
+# Arquivos temporários
+tmp/
+temp/
+*.tmp
+
+# ===================================
+# SEGURANÇA E CREDENCIAIS
+# ===================================
+
+# Chaves privadas
+*.pem
+*.key
+*.cert
+
+# Credenciais
+credentials.json
+secrets.json
+config.local.js
+
+# Tokens
+.token
+*.token
+
+# ===================================
+# BACKUP E VERSÕES
+# ===================================
+
+# Backups
+*.bak
+*.backup
+*.old
+backup/
+
+# Versões antigas
+versions/
+_old/
+
+# ===================================
+# DOCUMENTAÇÃO E NOTAS
+# ===================================
+
+# Notas pessoais
+NOTAS.md
+TODO-PRIVADO.md
+notes/
+
+# Rascunhos
+drafts/
+rascunhos/
+
+# ===================================
+# TESTES
+# ===================================
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Test results
+test-results/
+cypress/videos/
+cypress/screenshots/
+
+# ===================================
+# DEPLOYMENT
+# ===================================
+
+# Vercel
+.vercel
+
+# Netlify
+.netlify
+
+# ===================================
+# FERRAMENTAS DE BUILD
+# ===================================
+
+# Webpack
+.webpack/
+
+# Parcel
+.parcel-cache/
+
+# ===================================
+# ANALYTICS E MONITORING
+# ===================================
+
+# Logs de analytics
+analytics/
+monitoring/
+
+# ===================================
+# OUTROS
+# ===================================
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Executáveis
+*.exe
+*.app
+
+# Compiled files
+*.o
+*.pyc
+*.class
+
+# ===================================
+# MANTER ESTRUTURA DE DIRETÓRIOS VAZIOS
+# ===================================
+
+# Use .gitkeep em diretórios que devem existir mas estarem vazios
+!.gitkeep
